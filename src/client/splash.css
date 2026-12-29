@@ -1,0 +1,89 @@
+#feed {
+  display: flex;
+  position: relative;
+  align-items: center;
+  isolation: isolate;
+  height: 100%;
+  background:
+    linear-gradient(90deg, #0d1e3beb, #0d1f3aa8 33%, #091f3733 60%, transparent 81%),
+    url('./art/keep.webp') 20% center/cover;
+  box-shadow: inset 0 -28px 50px #08173055;
+  touch-action: pan-y;
+}
+.copy {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: clamp(10px, 5vh, 26px);
+  padding-left: 5vw;
+}
+#feed .brand {
+  display: flex;
+  font-size: min(8vw, 17vh);
+  line-height: 1;
+}
+#feed .brand svg {
+  width: 1.18em;
+  height: 1.18em;
+}
+#feed .brand > span {
+  display: block;
+}
+#feed p {
+  font: 800 clamp(15px, 3.18vw, 24px)/1.35 'Nunito';
+  text-shadow: 0 2px 2px #051323;
+}
+#launch {
+  font-size: clamp(21px, 4.5vw, 34px);
+  padding: 0.52em 0.88em 0.64em;
+  gap: 8px;
+}
+#launch svg {
+  width: 0.8em;
+}
+#preview {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  border-radius: 20px;
+  padding: 6px 13px;
+  color: #fce6b7;
+  background: #112139e6;
+  font-size: clamp(13px, 2.3vw, 17px);
+}
+@media (max-aspect-ratio: 1.23) {
+  #feed {
+    background:
+      linear-gradient(#0b1b3e83, #0a1d3800 38%, #0f233ff2 83%),
+      url('./art/keep.webp') 62% center/cover;
+    justify-content: center;
+  }
+  .copy {
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    gap: 2.5vh;
+    padding: 6vh 0 12vh;
+    justify-content: flex-end;
+  }
+  #feed .brand {
+    font-size: 12vw;
+    margin-bottom: auto;
+  }
+  #feed p {
+    text-align: center;
+    font-size: min(5vw, 4.4vh);
+  }
+  #launch {
+    font-size: min(6.2vw, 5.4vh);
+    width: 68%;
+    border-radius: 15px;
+  }
+  #preview {
+    bottom: 2vh;
+    left: 0;
+    right: 0;
+    background: none;
+    text-align: center;
+  }
+}

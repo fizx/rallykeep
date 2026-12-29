@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#18263b" />
+    <title>Rallykeep · Co-op Tower Defense</title>
+  </head>
+  <body>
+    <main id="game">
+      <canvas id="land" aria-label="The Rallykeep battlefield. Tap ground to move."></canvas>
+      <section id="labels" aria-label="Tower sites"></section>
+      <header>
+        <button class="brand plain" id="guide" aria-label="Rallykeep · How to play"></button>
+        <div class="stats panel">
+          <span id="life"></span
+          ><button class="plain" id="gold" aria-label="Treasury and spending limits"></button
+          ><span id="wave"></span>
+        </div>
+        <div class="controls">
+          <button class="panel" id="party" aria-label="Defenders"></button>
+          <button class="panel" id="mute" aria-label="Sound"></button>
+          <button class="panel" id="help" aria-label="How to play">?</button>
+        </div>
+      </header>
+      <div id="mapbox">
+        <canvas id="map" width="320" height="320" aria-label="Battle map, tap to pan"></canvas>
+      </div>
+      <button class="panel" id="ping" aria-label="Signal your team"></button
+      ><button class="panel" id="home" aria-label="Center on castle"></button
+      ><button class="panel" id="zoom" aria-label="Zoom in"></button>
+      <div id="notification" role="status" hidden></div>
+      <aside id="panel" hidden></aside>
+      <section id="bottom">
+        <div id="hint"></div>
+        <div id="dock">
+          <div id="shop" class="panel"></div>
+          <div id="commands"><button id="spell"></button><button id="start"></button></div>
+        </div>
+      </section>
+      <div id="shade" hidden>
+        <section
+          id="dialog"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="title"
+          class="panel"
+        ></section>
+      </div>
+      <section id="loading"><b>Rallykeep</b><span>Gathering the guard…</span></section>
+    </main>
+    <script type="module" src="./game.ts"></script>
+  </body>
+</html>
